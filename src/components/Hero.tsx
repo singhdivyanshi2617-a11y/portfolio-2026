@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import { assetUrl } from '../data/portfolio';
 
 const EDITORIAL_EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
 
@@ -118,7 +119,7 @@ export function Hero() {
           className="absolute left-[14.8%] top-[47%] z-20 w-[15.3%]"
         >
           <img
-            src="/assets/hero/lucknow_hero.png"
+            src={assetUrl('assets/hero/lucknow_hero.png')}
             alt="Lucknow architectural heritage gateway"
             referrerPolicy="no-referrer"
             className="h-auto w-full select-none object-contain transition-transform duration-700 ease-out hover:scale-[1.03]"
@@ -158,7 +159,7 @@ export function Hero() {
         >
           <div className="relative overflow-hidden bg-[#161412]">
             <img
-              src="/assets/hero/theatre_photo.png"
+              src={assetUrl('assets/hero/theatre_photo.png')}
               alt="Monochrome theatre auditorium under a single spotlight"
               referrerPolicy="no-referrer"
               className="h-auto w-full select-none object-cover"
@@ -178,7 +179,7 @@ export function Hero() {
           className="pointer-events-none absolute left-[50%] top-[4.2%] z-20 w-[28.2%] -translate-x-1/2"
         >
           <img
-            src="/assets/hero/portrait_hero.png"
+            src={assetUrl('assets/hero/portrait_hero.png')}
             alt="Black and white portrait of Divyanshi Singh"
             referrerPolicy="no-referrer"
             className="h-auto w-full select-none object-contain [mask-image:linear-gradient(to_bottom,black_82%,transparent_100%)]"
@@ -262,7 +263,7 @@ export function Hero() {
           className="absolute left-[64.1%] top-[57.5%] z-40 w-[26.2%] animate-subtle-float"
         >
           <img
-            src="/assets/hero/sketchbook.png"
+            src={assetUrl('assets/hero/sketchbook.png')}
             alt="Open sketchbook showing packaging, monogram B, lotus logo, and colour palette sketches"
             referrerPolicy="no-referrer"
             className="h-auto w-full select-none object-contain drop-shadow-[0_14px_24px_rgba(41,37,34,0.22)] transition-transform duration-500 ease-out hover:scale-[1.02]"
@@ -312,7 +313,7 @@ export function Hero() {
             className="relative z-10 w-[235px]"
           >
             <img
-              src="/assets/hero/portrait_hero.png"
+              src={assetUrl('assets/hero/portrait_hero.png')}
               alt="Black and white portrait of Divyanshi Singh"
               referrerPolicy="no-referrer"
               className="h-auto w-full object-contain [mask-image:linear-gradient(to_bottom,black_82%,transparent_100%)]"
@@ -352,7 +353,7 @@ export function Hero() {
         >
           <div className="flex justify-center">
             <img
-              src="/assets/hero/lucknow_hero.png"
+              src={assetUrl('assets/hero/lucknow_hero.png')}
               alt="Lucknow architectural gateway"
               referrerPolicy="no-referrer"
               className="w-24 object-contain"
@@ -361,7 +362,7 @@ export function Hero() {
           <div className="flex justify-center">
             <div className="-rotate-2 bg-[#F4EBDD] p-1 shadow-md border border-[#292522]/12">
               <img
-                src="/assets/hero/theatre_photo.png"
+                src={assetUrl('assets/hero/theatre_photo.png')}
                 alt="Monochrome theatre auditorium under spotlight"
                 referrerPolicy="no-referrer"
                 className="w-24 object-cover"
@@ -370,7 +371,7 @@ export function Hero() {
           </div>
           <div className="flex justify-center">
             <img
-              src="/assets/hero/sketchbook.png"
+              src={assetUrl('assets/hero/sketchbook.png')}
               alt="Open branding and packaging sketchbook"
               referrerPolicy="no-referrer"
               className="w-28 object-contain drop-shadow-md"

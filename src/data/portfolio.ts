@@ -1,3 +1,8 @@
+export function assetUrl(path: string): string {
+  const cleanPath = path.replace(/^\/+/, '');
+  return `${import.meta.env.BASE_URL}${cleanPath}`;
+}
+
 export interface ProjectItem {
   number: string;
   title: string;
@@ -45,12 +50,14 @@ export const SITE_META = {
     'Social Media',
     'Visual Storytelling',
   ],
-  heroImage: '/assets/aistudio/WhatsApp_Image_2026-03-09_at_2.48.51_PM_c8532727.jpeg',
+  heroImage: assetUrl(
+    'assets/aistudio/WhatsApp_Image_2026-03-09_at_2.48.51_PM_c8532727.jpeg'
+  ),
   heroImageAlt:
     'Black and white editorial portrait of Divyanshi Singh in a saree',
-  aboutPortrait: '/assets/aistudio/download_3b303b9d.png',
+  aboutPortrait: assetUrl('assets/aistudio/download_3b303b9d.png'),
   aboutPortraitAlt: 'Portrait of Divyanshi Singh outdoors in a black wrap dress',
-  cvPath: '/assets/Divyanshi_Singh_CV.pdf',
+  cvPath: assetUrl('assets/Divyanshi_Singh_CV.pdf'),
   cvFilename: 'Divyanshi_Singh_CV.pdf',
 } as const;
 
@@ -70,7 +77,7 @@ export const SELECTED_PROJECTS: ProjectItem[] = [
     category: 'Advertising & Marketing Campaign',
     description:
       'An advertising and marketing campaign for an occasion-led Indian handbag brand, exploring cultural expression through visual identity, storytelling and billboard design.',
-    image: '/assets/aistudio/final_binduli_-01_f9bcfcab.png',
+    image: assetUrl('assets/aistudio/final_binduli_-01_f9bcfcab.png'),
     imageAlt:
       'BINDULI — Bags for Special Moments, A Celebration of Meaning advertising and marketing campaign cover',
     behanceUrl:
@@ -84,7 +91,7 @@ export const SELECTED_PROJECTS: ProjectItem[] = [
     category: 'Coffee Table Book Design / Editorial Design',
     description:
       'A publication celebrating the women who transformed theatre before cinema gave them visibility. An exploration of forgotten voices, history and visual storytelling.',
-    image: '/assets/aistudio/1_c8957aee.png',
+    image: assetUrl('assets/aistudio/1_c8957aee.png'),
     imageAlt:
       'She Was Here Before Cinema hardcover coffee table book design presentation',
     behanceUrl:
@@ -98,7 +105,7 @@ export const SELECTED_PROJECTS: ProjectItem[] = [
     category: 'Social Media Design',
     description:
       'A social media project exploring digital communication, creative content and visual storytelling through platform-focused design.',
-    image: '/assets/aistudio/1_5c38467d.png',
+    image: assetUrl('assets/aistudio/1_5c38467d.png'),
     imageAlt:
       'Beyond the Feed — Social Media & Content Work presentation cover by Divyanshi Singh',
     behanceUrl: 'https://www.behance.net/gallery/258968937/Beyond-the-Feed',
@@ -113,7 +120,7 @@ export const SELECTED_PROJECTS: ProjectItem[] = [
     category: 'Photography / Visual Storytelling',
     description:
       'A photographic exploration of the atmosphere, people, textures and everyday visual poetry of Indian marketplaces.',
-    image: '/assets/aistudio/Screenshot_2026-12-13_162138_9c594f84.png',
+    image: assetUrl('assets/aistudio/Screenshot_2026-12-13_162138_9c594f84.png'),
     imageAlt:
       'Bazaar Ki Fiza — A Visual Poetic Exploration marketplace photography cover',
     behanceUrl:
